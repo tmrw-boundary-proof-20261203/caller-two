@@ -1,0 +1,9 @@
+name: Synthetic claims caller
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  observe:
+    permissions:
+      id-token: write
+    uses: tmrw-boundary-proof-20261203/trusted/.github/workflows/claims-proof.yml@5abe77e2acf03b74035af879aea6a44ab6f2f2cc
